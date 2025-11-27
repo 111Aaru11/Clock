@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container" id = "nid">
+        <p><b>wekcome to javascript</b></p>
+    </div>
+    <button id="click" onclick = clicked()>Click Me</button>
+    <div class = "container">
+        <h1>Hi how are you</h1>
+    </div>
+    <script>
+        console.log("hello world");
+        console.warn("new");
+        document.write("i love you aarushi");
+        console.clear();
+        tn = document.getElementsByTagName("div")
+        createElement = document.createElement('h2')
+        createElement.innerText = "New beginnings"
+        tn[0].appendChild(createElement)
+
+        function clicked(){
+            console.log("the button was clicked");
+        }
+        window.onload= function(){
+            console.log("The document was loaded")
+        }
+        // nid.addEventListener('mouseover', function(){
+        //     console.log("CLICKED")
+        // })
+        // let prevHTML = document.querySelectorAll(".container")[1].innerHTML;
+        // // console.log(prevHTML)
+        // nid.addEventListener('mouseup', function(){
+        //     document.querySelectorAll(".container")[1].innerHTML = prevHTML
+        //     console.log("mouseup")
+        // })
+        // document.getElementsByClassName("container")[0].addEventListener('click', function(){
+        //     console.log("wowwwwwwwwwwwwwwwwwww")
+        // })
+        // nid.addEventListener('mousedown', function(){
+        //     document.querySelectorAll(".container")[1].innerHTML = "<h2>I liked you</h2>"
+        //     console.log("mousedown")
+        // })
+        // sum = (a,b)=>{
+        //     return a+b;
+        // }
+        // logkaro = ()=>{
+        //     document.querySelectorAll(".container")[1].innerHTML = "<h2>Iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii>";
+        //         console.log("uuuuuuuuuuuuuuu")
+        // }
+        // setTimeout(logkaro, 5000);
+        logkaro = ()=>{
+            document.querySelectorAll(".container")[1].innerHTML = "<h2>Iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii>";
+                console.log("uuuuuuuuuuuuuuu")
+        }
+        a = setInterval(logkaro, 5000);
+    </script>
+</body>
+</html>
